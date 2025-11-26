@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    background: blue;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.header h1{
+    margin: 0;
+    font-size: 36px;
+    color: black;
+}
+.header p{
+    margin: 0;
+    font-size: 20px;
+    color: black;
+
+}
+.profile-photo {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 3px 3px 8px #000;
+}
+section{
+    margin-bottom: 35px;
+}
+
+section h2{
+    font-size: 36px;
+    border-bottom: 2px solid white;
+    padding-bottom: 15px;
+    margin-bottom: 10px;
+    color: black;
+}
+section li{
+    display: flex;
+    font-size: 20px;
+    color: black;
+    line-height: 1.6;
+}
+ul{
+    padding-left: 20px;
+}
+
+.job{
+    margin-bottom: 20px;
+
+}
+.job span {
+    font-size: 0.9rem;
+    color: black;
+
+}
+.hobbies ul li{
+    margin-bottom: 5px;
+
+}
+header {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+}
+.profile-photo img {
+    width: 100px;
+    height: 100px;
+}
+.container{
+    padding: 20px;
+    margin: 20px;
+}
+header h1{
+    font-size: 1.8rem;
+}
